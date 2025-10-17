@@ -1,0 +1,445 @@
+<html lang="zh-CN"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红寺堡"攒劲姐"：把日子过旺，让精神发光。</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E63946',
+                        secondary: '#1D3557',
+                        accent: '#F1FAEE',
+                        neutral: '#A8DADC',
+                        dark: '#457B9D'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+            .card-shadow {
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            }
+            .animate-float {
+                animation: float 6s ease-in-out infinite;
+            }
+            .animate-fade-in {
+                animation: fadeIn 0.8s ease-in forwards;
+            }
+            .animate-slide-up {
+                animation: slideUp 0.6s ease-out forwards;
+            }
+            .bg-blur {
+                backdrop-filter: blur(8px);
+            }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-accent text-secondary font-sans">
+    <!-- 顶部横幅 -->
+    <header class="relative overflow-hidden bg-primary text-white">
+        <!-- 改为纯色背景，移除图片 -->
+        
+        <div class="container mx-auto px-4 py-16 md:py-24 relative z-10">
+            <h1 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-center leading-tight text-shadow animate-fade-in">
+                红寺堡"攒劲姐"
+            </h1>
+            <p class="text-[clamp(1.2rem,3vw,1.8rem)] text-center mt-4 text-shadow animate-fade-in" style="animation-delay: 0.2s">把日子过旺，让精神发光。</p>
+            <div class="mt-8 text-center animate-fade-in" style="animation-delay: 0.4s">
+                <p class="inline-block bg-white/20 bg-blur px-6 py-3 rounded-full text-lg font-medium">
+                    <i class="fa fa-hand-pointer-o mr-2"></i>点击人物画像，解锁她的奋斗心声
+                </p>
+            </div>
+        </div>
+        <div class="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-accent to-transparent"></div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- 引言部分 -->
+        <section class="mb-16 max-w-3xl mx-auto text-center opacity-0 animate-slide-up" style="animation-delay: 0.1s; animation-fill-mode: forwards;">
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <p class="text-lg md:text-xl text-gray-700 leading-relaxed italic">
+                    在红寺堡的晨光里，"攒劲女子" 的身影是最美的风景线。她们把对生活的热忱，揉进揉面的掌心、洒进育苗的田间，将迁徙的奔波、扎根的艰辛，都酿成了日子里的甜。
+                </p>
+            </div>
+        </section>
+
+        <!-- 李耀梅 -->
+        <section class="mb-20 opacity-0 animate-slide-up" style="animation-delay: 0.2s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="liyaomei-img">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/2c0f1d5e3c6e4e31a4dcfa57f3943807~tplv-a9rns2rl98-image.image?rcl=202510170917025698BD39ED602030EA41&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761268626&amp;x-signature=Eiz9vNl%2FLNNB5BT3aPWjAesgvlc%3D" alt="李耀梅在芨芨草间劳作的场景" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">芨芨草里扎新生，带领姐妹脱贫困</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            芨芨草里扎出新生
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【李耀梅】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            李耀梅，耀梅洁具专业合作社法人，扎扫帚带领着村民脱贫致富。
+                        </p>
+                        <div class="mb-6">
+                            <button id="liyaomei-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                <i class="fa fa-volume-up mr-2"></i>
+                                <span>点击此处，听见她的初心</span>
+                            </button>
+                        </div>
+                        <div id="liyaomei-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary italic">
+                            "埋头苦干，把自己活成逗号；挺直腰杆，就是个叹号！"
+                            
+                            <br><br>
+                            
+                            车祸摔断腿、大病背巨债，最难时30万欠款压得喘不过气。但芨芨草风吹不倒，自己更不肯倒——3年扎了2.5万把扫帚，终于还清外债。这双手能撑起家，也能带着五十多个姐妹挣工钱！
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 徐海侠 -->
+        <section class="mb-20 opacity-0 animate-slide-up" style="animation-delay: 0.3s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex flex-row-reverse">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="xuhaixia-img">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/eac71cc896f4444aac8e3e86561ee195~tplv-a9rns2rl98-image.image?rcl=202510170916459D5D94D652F8404CEA37&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761268607&amp;x-signature=RKkY0ZgMcMpxa3SCkroXFhKUCJY%3D" alt="徐海侠在电商孵化园指导员工" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">拐杖撑起创业路，帮扶他人暖人心</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            拐杖撑起帮扶天空
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【徐海侠】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            徐海侠，红寺堡区残疾人综合服务中心负责人，带动了上百名残疾人和脱贫户就业。
+                        </p>
+                        <div class="mb-6">
+                            <div class="flex items-center mb-2">
+                                <button id="xuhaixia-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                    <i class="fa fa-clock-o mr-2"></i>
+                                    <span>长按进度条，解锁她的坚持</span>
+                                </button>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                <div id="xuhaixia-progress" class="bg-primary h-2.5 rounded-full w-0 transition-all duration-1000"></div>
+                            </div>
+                        </div>
+                        <div id="xuhaixia-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary">
+                            "不想拖累人，不拼咋有出路？"
+                            
+                            <br><br>
+                            
+                            26岁截肢后，揣3000元拄拐开美发店。别人说残疾人难成事，偏要闯——从铁皮房到孵化60余家企业，带动600多人就业。淋过雨的自己，想为更多人撑把伞。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 郝静 -->
+        <section class="mb-20 opacity-0 animate-slide-up" style="animation-delay: 0.4s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="haojing-img">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/e5b95ee9e67a4966b671b1114c1a47c0~tplv-a9rns2rl98-image.image?rcl=20251017091629AFFAAF5A6BD4C8EC916B&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761268591&amp;x-signature=NPaWj4zTb7zy0Sw8mSi4LmoIPc4%3D" alt="郝静与学生在国旗下合影" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">二十年守讲台，用热爱育桃李</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            芳华守护桃李成荫
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【郝静】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            郝静，红寺堡区第二中学教师，二十年驻守讲台、默默奉献。
+                        </p>
+                        <div class="mb-6">
+                            <button id="haojing-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                <i class="fa fa-leaf mr-2"></i>
+                                <span>点击鲜花，聆听她的心声</span>
+                            </button>
+                        </div>
+                        <div id="haojing-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary">
+                            "看到学生们求知的眼神，我选择留下来。"
+                            
+                            <br><br>
+                            
+                            二十年前的条件太艰苦，但看到学生们求知的眼神，就不舍得离开。在育人这条路上勇挑重担、默默奉献。努力让自己成为一名更加优秀的教师，立己达人，不辜负红寺堡区这片教育的热土。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 王琴 -->
+        <section class="mb-20 opacity-0 animate-slide-up" style="animation-delay: 0.5s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex flex-row-reverse">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="wangqin-img">
+                        <img src="https://p9-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/2806e60961e9414ba2fc5a69509ce553~tplv-a9rns2rl98-image.image?rcl=20251016172726FCAAD06C0F6D9AA11FA0&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761211653&amp;x-signature=XYrbzb5nkYu0hWkQCF05pHtSJDw%3D" alt="王琴在快递智能分练车间" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">快递织就独立路，双手创造好生活</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            快递运出独立坦途
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【王琴】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            王琴，吴忠市中通快递有限公司红寺堡分公司负责人，努力拼搏活出了独立而精彩的人生。
+                        </p>
+                        <div class="mb-6">
+                            <button id="wangqin-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                <i class="fa fa-box mr-2"></i>
+                                <span>拆开快递，倾听她的内心</span>
+                            </button>
+                        </div>
+                        <div id="wangqin-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary">
+                            "我靠自己的双手养活家庭，凭自己的努力完成工作，这让我非常自豪。"
+                            
+                            <br><br>
+                            
+                            同心县王琴签文书曾写丈夫名，被"你没有自己的名字吗"问醒，之后接手中通快递，站历经艰辛，12年将站点做大，拥有多网点与新厂房。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 马慧娟 -->
+        <section class="mb-20 opacity-0 animate-slide-up" style="animation-delay: 0.6s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="mahuijuan-img">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/5bafb6bd8231476cacc3ae613ded7213~tplv-a9rns2rl98-image.image?rcl=202510161726002E482400B5849BAB3039&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761211566&amp;x-signature=9tEI8wjpwtbkVdvhxP98us05pBk%3D" alt="马慧娟在炕头书桌前写作" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">拇指敲出移民史，笔尖传递百姓声</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            指尖敲出移民史诗
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【马慧娟】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            马慧娟，作家，用文字记录黄土地的变迁，更为百姓的心声代言。
+                        </p>
+                        <div class="mb-6">
+                            <button id="mahuijuan-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                <i class="fa fa-book mr-2"></i>
+                                <span>点击书本，倾听她的远方</span>
+                            </button>
+                        </div>
+                        <div id="mahuijuan-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary">
+                            "我不希望自己变成黄风中的一粒沙，风一吹就没了。"
+                            
+                            <br><br>
+                            
+                            刚搬迁时，怕成"黄风中的沙"，就用拇指在手机上敲字。13年写300多万字，把移民故事写成书。现在当全国人大代表，要把基层女性的心声，带到更大的舞台。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 李志巧 -->
+        <section class="mb-12 opacity-0 animate-slide-up" style="animation-delay: 0.7s; animation-fill-mode: forwards;">
+            <div class="bg-white rounded-2xl overflow-hidden card-shadow transform transition-all duration-500 hover:scale-[1.01]">
+                <div class="md:flex flex-row-reverse">
+                    <div class="md:w-1/2 relative overflow-hidden group cursor-pointer" id="lizhiqiao-img">
+                        <img src="https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/pc/code_assistant/199d4e763c8b421d8f2d9bfddc9c26f0~tplv-a9rns2rl98-image.image?rcl=20251016172522C92C361EB6D9D59EE114&amp;rk3s=8e244e95&amp;rrcfp=e75484ac&amp;x-expires=1761211528&amp;x-signature=FdDIlkAl29alXwwBCbi8XlKtyTE%3D" alt="李志巧在黄花菜基地" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-secondary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-6">
+                                <i class="fa fa-play-circle-o text-5xl mb-4"></i>
+                                <p class="text-xl font-medium">黄花丛中当梁柱，带领乡亲富起来</p>
+                            </div>
+                        </div>
+                        <div class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            黄花丛中种出希望
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 p-6 md:p-8">
+                        <h2 class="text-2xl md:text-3xl font-bold text-secondary mb-4">【李志巧】</h2>
+                        <p class="text-gray-700 mb-6 leading-relaxed">
+                            李志巧，红寺堡区太阳山银巧农林专业合作社负责人，将产业发展与乡村振兴事业衔接起来，带领乡亲们致富。
+                        </p>
+                        <div class="mb-6">
+                            <button id="lizhiqiao-btn" class="flex items-center text-dark font-medium hover:text-primary transition-colors cursor-pointer">
+                                <i class="fa fa-star mr-2"></i>
+                                <span>点击星光，解锁她的梦想</span>
+                            </button>
+                        </div>
+                        <div id="lizhiqiao-quote" class="hidden bg-neutral/30 p-6 rounded-xl border-l-4 border-primary">
+                            "我得站起来，家里才有顶梁柱。"
+                            
+                            <br><br>
+                            
+                            丈夫走后，自己就是家里的顶梁柱。带着姐妹们凌晨3点下地，手指染得黢黑也不歇。现在合作社年产值400万，黄河水浇得花儿旺，妇女的日子更要旺！
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 结语部分 -->
+        <section class="mt-16 mb-8 max-w-3xl mx-auto text-center opacity-0 animate-slide-up" style="animation-delay: 0.8s; animation-fill-mode: forwards;">
+            <div class="bg-white p-8 rounded-2xl card-shadow">
+                <p class="text-lg md:text-xl text-gray-700 leading-relaxed italic">
+                    真正的昂扬从不是战胜他人，而是突破自我；真正的光芒，从不是聚光灯下的璀璨，而是在平凡里始终向上的模样。这股藏在烟火气里的"攒劲"，终将成为更多人前行的底气，照亮每一条向阳而生的路。
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚信息 -->
+    <footer class="bg-secondary text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-center md:text-left">记者：程曼诗</p>
+                </div>
+                <div class="mb-4 md:mb-0">
+                    <p class="text-center">美术：胡润志 王一宁</p>
+                </div>
+                <div>
+                    <p class="text-center md:text-right">审核：周洁 张聪</p>
+                </div>
+            </div>
+            <div class="mt-6 text-center text-sm text-gray-300">
+                <p>© 2025 红寺堡"攒劲姐"事迹宣传 | 奋斗的人生最美丽</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 交互脚本 -->
+    <script>
+        // 页面加载完成后执行
+        document.addEventListener('DOMContentLoaded', function() {
+            // 为每个按钮添加点击事件，显示对应的引言
+            setupInteraction('liyaomei');
+            setupInteraction('xuhaixia');
+            setupInteraction('haojing');
+            setupInteraction('wangqin');
+            setupInteraction('mahuijuan');
+            setupInteraction('lizhiqiao');
+            
+            // 徐海侠的进度条特殊处理
+            const xuhaixiaProgress = document.getElementById('xuhaixia-progress');
+            const xuhaixiaBtn = document.getElementById('xuhaixia-btn');
+            const xuhaixiaQuote = document.getElementById('xuhaixia-quote');
+            
+            xuhaixiaBtn.addEventListener('mousedown', function() {
+                xuhaixiaProgress.style.width = '100%';
+            });
+            
+            document.addEventListener('mouseup', function() {
+                if (xuhaixiaProgress.style.width === '100%') {
+                    xuhaixiaQuote.classList.remove('hidden');
+                    xuhaixiaQuote.classList.add('animate-fade-in');
+                }
+            });
+            
+            // 人物图片点击也显示引言
+            document.querySelectorAll('[id$="-img"]').forEach(img => {
+                const id = img.id.replace('-img', '');
+                img.addEventListener('click', function() {
+                    const quote = document.getElementById(`${id}-quote`);
+                    if (quote.classList.contains('hidden')) {
+                        quote.classList.remove('hidden');
+                        quote.classList.add('animate-fade-in');
+                    } else {
+                        quote.classList.add('hidden');
+                    }
+                });
+            });
+            
+            // 实现滚动动画
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            
+            document.querySelectorAll('section').forEach(section => {
+                observer.observe(section);
+            });
+        });
+        
+        // 设置交互函数
+        function setupInteraction(id) {
+            const btn = document.getElementById(`${id}-btn`);
+            const quote = document.getElementById(`${id}-quote`);
+            
+            if (btn && quote) {
+                btn.addEventListener('click', function() {
+                    if (quote.classList.contains('hidden')) {
+                        quote.classList.remove('hidden');
+                        quote.classList.add('animate-fade-in');
+                    } else {
+                        quote.classList.add('hidden');
+                    }
+                });
+            }
+        }
+    </script>
+
+    
+    </body></html>
